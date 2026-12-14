@@ -1,0 +1,15 @@
+﻿# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.tmp
+.cache/
+
+# Internal Security Audits & Deliverables
+docs/*/security-audit-findings.md
+docs/*/deliverables.md
+docs/*/certik-checklist.md
+
+# Legal Documents & Filings (Local Reference Only)
+legal-docs/

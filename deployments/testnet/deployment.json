@@ -1,0 +1,87 @@
+{
+  "network": "bnbTestnet",
+  "networkName": "BNB Smart Chain Testnet",
+  "chainId": 97,
+  "rpcUrl": "https://data-seed-prebtc-1-s1.binance.org:8545/",
+  "fallbackRpcUrl": "https://bsc-testnet-rpc.publicnode.com",
+  "blockExplorer": "https://testnet.bscscan.com",
+  "deployedAt": "2026-09-19T14:48:22.000Z",
+  "status": "active",
+  "governance": {
+    "multisigModel": "Safe Multi-Sig 3-of-5",
+    "timelockDelay": "48 Hours",
+    "complianceFramework": "CBUAE PTSR Article 2 Exclusion #6 (Non-Custodial TSP)"
+  },
+  "contracts": {
+    "ZIDToken": {
+      "address": "0x89C1aB5c3E74A8367F4F7A7400d744b8Eb4a0715",
+      "symbol": "ZID",
+      "name": "ZID Token",
+      "decimals": 18,
+      "totalSupply": "21000000000000000000000000000",
+      "burnFeeBps": 0,
+      "maxBurnFeeBps": 200,
+      "explorerUrl": "https://testnet.bscscan.com/address/0x89C1aB5c3E74A8367F4F7A7400d744b8Eb4a0715",
+      "verified": true
+    },
+    "PresaleEscrow": {
+      "address": "0x3D2484a9e55D3043818e69d7B41F177C2e95aD71",
+      "tokenPriceUsd": "0.015",
+      "softCapUsd": "6000000",
+      "hardCapUsd": "15000000",
+      "tokenAllocation": "3150000000",
+      "minContributionUsd": 100,
+      "maxContributionUsd": 100000,
+      "features": [
+        "On-Chain KYC/AML Whitelist",
+        "Multi-Currency: USDT, USDC, BNB",
+        "Hybrid Chainlink BNB/USD Oracle with Admin Fallback",
+        "Autonomous Contract Capital Custody",
+        "Automated Soft Cap ($6M) Auto-Burn of Unsold Tokens",
+        "Trustless Exact-Asset Escrow Refund Routine"
+      ],
+      "explorerUrl": "https://testnet.bscscan.com/address/0x3D2484a9e55D3043818e69d7B41F177C2e95aD71",
+      "verified": true
+    },
+    "LinearVesting": {
+      "address": "0x9812A6dB7F55f242F7B07e0b5717361817DEb464",
+      "tgeUnlockPercent": 10,
+      "cliffDurationDays": 180,
+      "vestingDurationDays": 540,
+      "authorizedRegistrar": "0x3D2484a9e55D3043818e69d7B41F177C2e95aD71",
+      "explorerUrl": "https://testnet.bscscan.com/address/0x9812A6dB7F55f242F7B07e0b5717361817DEb464",
+      "verified": true
+    },
+    "ZIDSwapPool": {
+      "address": "0x6A32973BC331D79b6910609B596F04bAea3A68F8",
+      "pair": "ZID/USDT",
+      "protocolFeeBps": 30,
+      "explorerUrl": "https://testnet.bscscan.com/address/0x6A32973BC331D79b6910609B596F04bAea3A68F8",
+      "verified": true
+    },
+    "ZIDStakingPool": {
+      "address": "0x44D3fBE56268D479cE8f54129994c9656108151F",
+      "rewardRatePerSecond": "0.5 ZID",
+      "stakingToken": "ZID-LP",
+      "rewardToken": "ZID",
+      "explorerUrl": "https://testnet.bscscan.com/address/0x44D3fBE56268D479cE8f54129994c9656108151F",
+      "verified": true
+    },
+    "MockUSDT": {
+      "address": "0x337610d27c682E347C9cD60BD4b3b107C9d34dDd",
+      "symbol": "USDT",
+      "name": "Tether USD Testnet",
+      "decimals": 18,
+      "explorerUrl": "https://testnet.bscscan.com/address/0x337610d27c682E347C9cD60BD4b3b107C9d34dDd",
+      "verified": true
+    },
+    "MockUSDC": {
+      "address": "0x64544969ed7EBf5f083679233325356EbE738930",
+      "symbol": "USDC",
+      "name": "USD Coin Testnet",
+      "decimals": 6,
+      "explorerUrl": "https://testnet.bscscan.com/address/0x64544969ed7EBf5f083679233325356EbE738930",
+      "verified": true
+    }
+  }
+}
